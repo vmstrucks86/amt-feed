@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<yml_catalog date="2026-04-18 12:00">
+  <shop>
+    <name>AMT-CLUB</name>
+    <company>ООО ВМС Тракс — официальный дилер завода АМТ Н.В.</company>
+    <url>https://amt-club.ru</url>
+    <email>info@vmstrucks.ru</email>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="12">Коммерческий транспорт</category>
+      <category id="122" parentId="12">Грузовики</category>
+      <category id="123" parentId="12">Тягачи</category>
+      <category id="125" parentId="12">Прицепы и полуприцепы</category>
+      <category id="127" parentId="12">Строительная техника</category>
+      <category id="132" parentId="12">Коммунальная техника</category>
+    </categories>
+    <sets>
+      <!-- Главный каталог -->
+      <set id="s1">
+        <name>Грузовики АМТ — каталог техники</name>
+        <url>https://amt-club.ru/catalog_amt</url>
+      </set>
+      <!-- Самосвалы -->
+      <set id="s2">
+        <name>Самосвалы АМТ 6х6 и 8х8</name>
+        <url>https://amt-club.ru/samosval</url>
+      </set>
+      <set id="s2a">
+        <name>Самосвалы АМТ 6х6</name>
+        <url>https://amt-club.ru/samosval_6x6</url>
+      </set>
+      <set id="s2b">
+        <name>Самосвалы АМТ 8х8</name>
+        <url>https://amt-club.ru/samosval_8x8</url>
+      </set>
+      <!-- Тягачи -->
+      <set id="s3">
+        <name>Седельные тягачи АМТ 6х6 и 8х8</name>
+        <url>https://amt-club.ru/trucks</url>
+      </set>
+      <set id="s3a">
+        <name>Тягачи АМТ 6х6</name>
+        <url>https://amt-club.ru/tyagach_6x6</url>
+      </set>
+      <!-- Сортиментовозы -->
+      <set id="s4">
+        <name>Сортиментовозы АМТ 6х6</name>
+        <url>https://amt-club.ru/sortimentovoz</url>
+      </set>
+      <!-- Бортовые -->
+      <set id="s5">
+        <name>Бортовые автомобили АМТ</name>
+        <url>https://amt-club.ru/bortovoi</url>
+      </set>
+      <!-- Спецтехника -->
+      <set id="s6">
+        <name>Спецтехника на шасси АМТ</name>
+        <url>https://amt-club.ru/spectehnika</url>
+      </set>
+      <!-- Шасси -->
+      <set id="s7">
+        <name>Шасси АМТ</name>
+        <url>https://amt-club.ru/shassi</url>
+      </set>
+      <!-- Газомоторная -->
+      <set id="s8">
+        <name>Газомоторная техника АМТ (CNG)</name>
+        <url>https://amt-club.ru/cng</url>
+      </set>
+      <!-- Отраслевые -->
+      <set id="s9">
+        <name>Техника АМТ для карьеров и майнинга</name>
+        <url>https://amt-club.ru/mining</url>
+      </set>
+      <set id="s10">
+        <name>Техника АМТ для нефтегаза</name>
+        <url>https://amt-club.ru/oil</url>
+      </set>
+      <!-- Полуприцепы -->
+      <set id="s11">
+        <name>Полуприцепы</name>
+        <url>https://amt-club.ru/catalog_amt</url>
+      </set>
+    </sets>
+    <offers>
+
+      <!-- ============================================================ -->
+      <!-- ПОДБОРКИ (агрегированные предложения по категориям)          -->
+      <!-- ============================================================ -->
+
+      <!-- Подборка: Все грузовики АМТ -->
+      <offer id="collection-all">
+        <name>Грузовики АМТ</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/catalog_amt</url>
+        <price from="true">11850000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Грузовые автомобили АМТ — российское производство, завод в г. Миасс. Самосвалы, тягачи, сортиментовозы, бортовые, спецтехника. Полный привод 4х4, 6х6, 8х8. Двигатели Cursor до 560 л.с.</description>
+        <param name="Конверсия">10</param>
+        <param name="Число объявлений">12</param>
+        <param name="Число объявлений во всех регионах">12</param>
+      </offer>
+
+      <!-- Подборка: Самосвалы АМТ -->
+      <offer id="collection-samosval">
+        <name>Самосвалы АМТ</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/samosval</url>
+        <price from="true">14500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Самосвалы АМТ 6х6 и 8х8 — полноприводные карьерные самосвалы российского производства. Грузоподъёмность до 25,5 т, двигатель Cursor до 560 л.с. Для карьеров, нефтегаза, строительства.</description>
+        <param name="Конверсия">9</param>
+        <param name="Число объявлений">4</param>
+        <param name="Число объявлений во всех регионах">4</param>
+      </offer>
+
+      <!-- Подборка: Тягачи АМТ -->
+      <offer id="collection-trucks">
+        <name>Седельные тягачи АМТ</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/trucks</url>
+        <price from="true">15000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Седельные тягачи АМТ 6х6 и 8х8 — полный привод для бездорожья. Автопоезда до 130 тонн. Двигатели Cursor до 560 л.с. Гарантия 200 тыс. км на силовую линию.</description>
+        <param name="Конверсия">9</param>
+        <param name="Число объявлений">3</param>
+        <param name="Число объявлений во всех регионах">3</param>
+      </offer>
+
+      <!-- Подборка: Сортиментовозы АМТ -->
+      <offer id="collection-sort">
+        <name>Сортиментовозы АМТ</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/sortimentovoz</url>
+        <price from="true">15000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Сортиментовозы (лесовозы) АМТ 6х6 — полноприводные грузовики для лесозаготовки. С гидроманипулятором. Грузоподъёмность до 26 тонн. Российское производство, г. Миасс.</description>
+        <param name="Конверсия">8</param>
+        <param name="Число объявлений">2</param>
+        <param name="Число объявлений во всех регионах">2</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — САМОСВАЛЫ                          -->
+      <!-- ============================================================ -->
+
+      <!-- Самосвал АМТ 652904 6x6 560 л.с. -->
+      <offer id="amt-652904-6x6-560">
+        <name>Самосвал АМТ 652904 6x6 560 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/samosval/samosval-6x6-amt-652904</url>
+        <price from="true">16500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s2, s2a, s9, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Самосвал АМТ 652904 6x6 — полноприводный карьерный самосвал. Двигатель Cursor 13, 560 л.с. Кузов 16 м³, грузоподъёмность 25,5 т. Полная масса 41 т. Северное исполнение до -50°C. Гарантия 200 тыс. км на силовую линию. Российское производство, завод АМТ Н.В., г. Миасс.</description>
+        <param name="Конверсия">8</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">560</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Самосвал АМТ 652900 6x6 480 л.с. -->
+      <offer id="amt-652900-6x6-480">
+        <name>Самосвал АМТ 652900 6x6 480 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/samosval_6x6</url>
+        <price from="true">14500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s2, s2a, s9, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Самосвал АМТ 652900 6x6 — полноприводный самосвал с двигателем Cursor 13, 480 л.с. Кузов 16 м³, грузоподъёмность до 25,5 т. Полная масса 33–41 т. Северное исполнение. Российское производство, г. Миасс.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Самосвал АМТ 752900 8x8 560 л.с. -->
+      <offer id="amt-752900-8x8-560">
+        <name>Самосвал АМТ 752900 8x8 560 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/samosval/samosval-8x8-amt-752900</url>
+        <price from="true">19500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s2, s2b, s9, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Самосвал АМТ 752900 8x8 — четырёхосный полноприводный самосвал для экстремальных условий. Двигатель Cursor 13, 560 л.с. Полная масса 44 т. Для горнодобывающей промышленности и нефтегаза. Северное исполнение до -50°C.</description>
+        <param name="Конверсия">8</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">560</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Самосвал АМТ 652901 6x4 -->
+      <offer id="amt-652901-6x4">
+        <name>Самосвал АМТ 652901 6x4 480 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/samosval</url>
+        <price from="true">13500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s2, s9</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Самосвал АМТ 652901 6x4 — задний привод, двигатель Cursor 13, 480 л.с. Для карьерных и строительных работ на дорогах с твёрдым покрытием. Российское производство.</description>
+        <param name="Конверсия">6</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Задний</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — ТЯГАЧИ                             -->
+      <!-- ============================================================ -->
+
+      <!-- Тягач АМТ 632910 6x6 560 л.с. -->
+      <offer id="amt-632910-6x6-560">
+        <name>Седельный тягач АМТ 632910 6x6 560 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/trucks/tyagach-6x6-amt</url>
+        <price from="true">15500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <set-ids>s3, s3a, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Седельный тягач АМТ 632910 6x6 — полноприводный тягач для тяжёлых условий. Двигатель Cursor 13, 560 л.с., 2500 Нм. КПП 12-ступ. Автопоезда до 90 тонн. Гарантия 200 тыс. км. Для нефтегаза, леса, бездорожья.</description>
+        <param name="Конверсия">8</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">560</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Тягач АМТ 633910 6x6 520 л.с. (сверхтяжёлый) -->
+      <offer id="amt-633910-6x6-520">
+        <name>Седельный тягач АМТ 633910 6x6 520 л.с. (до 130 тонн)</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/tyagach_6x6</url>
+        <price from="true">17000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <set-ids>s3, s3a, s9, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Сверхтяжёлый седельный тягач АМТ 633910 6x6 — автопоезда до 130 тонн. Двигатель Cursor 13, 520 л.с. Для перевозки буровых установок, негабаритных грузов, тяжёлой спецтехники. Северное исполнение.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">520</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Тягач АМТ 732910 8x8 -->
+      <offer id="amt-732910-8x8">
+        <name>Седельный тягач АМТ 732910 8x8 560 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/trucks/tyagach-8x8-amt</url>
+        <price from="true">21000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <set-ids>s3, s9, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Седельный тягач АМТ 732910 8x8 — четырёхосный полноприводный тягач. Двигатель Cursor 13, 560 л.с. Для экстремальных условий: месторождения, зимники, бездорожье. Автопоезда свыше 100 тонн.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">560</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — СОРТИМЕНТОВОЗЫ                     -->
+      <!-- ============================================================ -->
+
+      <!-- Сортиментовоз АМТ 632922 6x6 -->
+      <offer id="amt-632922-6x6">
+        <name>Сортиментовоз АМТ 632922 6x6 480 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/sortimentovoz/sortimentovoz-6x6-amt</url>
+        <price from="true">16000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s4</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Сортиментовоз (лесовоз) АМТ 632922 6x6 — полноприводный грузовик для лесозаготовки. С гидроманипулятором. Двигатель Cursor 13, 480 л.с. Грузоподъёмность до 26 тонн. Для перевозки леса-кругляка в условиях бездорожья.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Сортиментовоз АМТ 632920 6x6 с гидроманипулятором -->
+      <offer id="amt-632920-6x6">
+        <name>Сортиментовоз АМТ 632920 6x6 с гидроманипулятором</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/sortimentovoz</url>
+        <price from="true">17500000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s4</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Сортиментовоз (лесовоз) АМТ 632920 6x6 с гидроманипулятором — для самостоятельной погрузки и перевозки сортиментов. Двигатель Cursor, полный привод. Работа в условиях бездорожья и лесных делянок.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — БОРТОВЫЕ                           -->
+      <!-- ============================================================ -->
+
+      <!-- Бортовой АМТ 6x6 с КМУ -->
+      <offer id="amt-bortovoi-6x6-kmu">
+        <name>Бортовой автомобиль АМТ 6x6 с КМУ 480 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/bortovoi</url>
+        <price from="true">16000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s5, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Бортовой автомобиль АМТ 6x6 с краном-манипулятором (КМУ) — полноприводный грузовик для перевозки грузов с самопогрузкой. Двигатель Cursor 13, 480 л.с. Для нефтегаза, строительства, снабжения.</description>
+        <param name="Конверсия">6</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — СПЕЦТЕХНИКА                        -->
+      <!-- ============================================================ -->
+
+      <!-- АТЗ 18 м3 на шасси АМТ 6x6 -->
+      <offer id="amt-atz-18-6x6">
+        <name>Автотопливозаправщик АТЗ-18 на шасси АМТ 6x6</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/catalog_amt/tproduct/481515248732-atz-18-m3-dva-otseka-na-shassi-amt-6h6</url>
+        <price>16250000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s6, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Автотопливозаправщик АТЗ-18 м³ на полноприводном шасси АМТ 6x6. Два отсека по 9 м³, насос СВН-80, соответствие ДОПОГ. Двигатель Cursor 13, 480 л.с. Для заправки техники на месторождениях и карьерах.</description>
+        <param name="Конверсия">7</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — ШАССИ                              -->
+      <!-- ============================================================ -->
+
+      <!-- Шасси АМТ 6329 6x6 -->
+      <offer id="amt-6329-6x6">
+        <name>Шасси АМТ 6329 6x6 480 л.с. — универсальное</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/shassi</url>
+        <price from="true">13000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s7, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Универсальное шасси АМТ 6329 6x6 — базовое полноприводное шасси для монтажа любых надстроек: автоцистерна, КМУ, вахтовый автобус, буровая установка, пожарная машина. Cursor 13, 480 л.с.</description>
+        <param name="Конверсия">6</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">480</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Шасси АМТ 6x2 Cursor 9 -->
+      <offer id="amt-shassi-6x2">
+        <name>Шасси АМТ 6x2 Cursor 9, 350 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/catalog_amt/tproduct/317708483702-shassi-amt-6h2-cursor-9-350-ls-tehniches</url>
+        <price>13794209</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s7</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Шасси АМТ 6x2 с двигателем Cursor 9, 350 л.с. Для монтажа фургонов, рефрижераторов, бортовых платформ. Экономичный вариант для дорог с твёрдым покрытием.</description>
+        <param name="Конверсия">5</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">8.7</param>
+        <param name="Двигатель, л.с.">350</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Задний</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Шасси АМТ 432900 4x4 Cursor 9 -->
+      <offer id="amt-432900-4x4">
+        <name>Шасси АМТ 432900 4x4 Cursor 9, 320 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/catalog_amt/tproduct/176227635612-shassi-4h4-amt-432900-euro-5-18-tonn-dvi</url>
+        <price>11850000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s7</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Шасси АМТ 432900 4x4 — двухосный полноприводный грузовик. Двигатель Cursor 9, 320 л.с. Полная масса 18 т. Компактная платформа для спецтехники, коммунального хозяйства, МЧС.</description>
+        <param name="Конверсия">5</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">8.7</param>
+        <param name="Двигатель, л.с.">320</param>
+        <param name="Топливо">Дизель</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- ============================================================ -->
+      <!-- КОНКРЕТНЫЕ ПРЕДЛОЖЕНИЯ — ГАЗОМОТОРНАЯ ТЕХНИКА (CNG)          -->
+      <!-- ============================================================ -->
+
+      <!-- Самосвал АМТ 758901 8x4 CNG 500 л.с. -->
+      <offer id="amt-758901-8x4-cng">
+        <name>Самосвал АМТ 758901 8x4 CNG (метан) 500 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/cng</url>
+        <price from="true">18000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>122</categoryId>
+        <set-ids>s8, s9</set-ids>
+        <picture>https://static.tildacdn.com/stor3430-3139-4162-a461-353365376238/45270877.jpg</picture>
+        <description>Газомоторный самосвал АМТ 758901 8x4 на метане (CNG). 500 л.с., баки 1670 л, запас хода 570 км. Экологичная альтернатива дизелю. Экономия на топливе до 40%.</description>
+        <param name="Конверсия">6</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">500</param>
+        <param name="Топливо">Пропан</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Задний</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+      <!-- Тягач АМТ 638910 6x6 CNG 500 л.с. -->
+      <offer id="amt-638910-6x6-cng">
+        <name>Седельный тягач АМТ 638910 6x6 CNG (метан) 500 л.с.</name>
+        <vendor>АМТ</vendor>
+        <url>https://amt-club.ru/cng</url>
+        <price from="true">19000000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <set-ids>s8, s10</set-ids>
+        <picture>https://static.tildacdn.com/stor3138-3337-4634-b834-396162626266/69235705.jpg</picture>
+        <description>Газомоторный тягач АМТ 638910 6x6 на метане (CNG). 500 л.с., полный привод, баки 1050 л, запас хода 300 км. Для работы вблизи АГНКС. Экономия на топливе.</description>
+        <param name="Конверсия">5</param>
+        <param name="Год создания">2026</param>
+        <param name="Пробег">0</param>
+        <param name="Двигатель, литры">12.9</param>
+        <param name="Двигатель, л.с.">500</param>
+        <param name="Топливо">Пропан</param>
+        <param name="Коробка передач">Механика</param>
+        <param name="Привод">Полный</param>
+        <param name="Состояние">Не требует ремонта</param>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
